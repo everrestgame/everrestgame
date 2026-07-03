@@ -12,7 +12,7 @@ A cozy 3D online multiplayer RPG on Solana. Be a Guild Master: recruit adventure
 ![Realtime](https://img.shields.io/badge/realtime-Colyseus-10B981)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
-[▶ Play](https://game.everrest.fun) · [🌐 Site](https://everrest.fun) · [𝕏 @everrestgame](https://x.com/everrestgame) · [💬 Telegram](https://t.me/everrestgame)
+[▶ Play](https://game.everrest.fun) · [🌐 Site](https://everrest.fun) · [𝕏 @everrestfun](https://x.com/everrestfun) · [💬 Telegram](https://t.me/everrestgame)
 
 </div>
 
@@ -91,7 +91,7 @@ Everrest is pre-token. There is **no public `$EVRST` sale, presale, or airdrop**
 
 - Anyone DMing you a "presale", "allocation", or "claim link" is a scammer.
 - We will never DM you first.
-- Trust only links published from [@everrestgame](https://x.com/everrestgame) and the official site.
+- Trust only links published from [@everrestfun](https://x.com/everrestfun) and the official site.
 - Always verify a contract address against official channels before interacting. Anything from a stranger is a scam.
 
 ---
